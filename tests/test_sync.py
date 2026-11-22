@@ -53,6 +53,11 @@ class T(unittest.TestCase):
         s = sync.chesscom_summary(st)
         self.assertEqual({r["mode"] for r in s["ratings"]}, {"rapid", "daily"})
         self.assertEqual(s["record"], {"win": 26, "loss": 29, "draw": 2})
+        daily = next(r for r in s["ratings"] if r["mode"] == "daily")
+        self.assertEqual(daily["games"], 47)
+        st["chess_daily"]["record"].update({"time_per_move": 82139, "timeout_percent": 25})
+        daily = next(r for r in sync.chesscom_summary(st)["ratings"] if r["mode"] == "daily")
+        self.assertEqual(daily["games"], 47)
 
 if __name__ == "__main__":
     unittest.main()

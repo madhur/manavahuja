@@ -57,8 +57,9 @@ def chesscom_summary(stats):
         s = stats.get("chess_" + mode)
         if not s:
             continue
+        wld = {k: s["record"].get(k, 0) for k in rec}
         ratings.append({"mode": mode, "rating": s["last"]["rating"], "provisional": False,
-                        "games": sum(s["record"].values())})
+                        "games": sum(wld.values())})
         for k in rec:
             rec[k] += s["record"].get(k, 0)
     return {"profile_url": "https://www.chess.com/member/" + CHESSCOM_USER, "ratings": ratings, "record": rec}

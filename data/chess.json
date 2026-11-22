@@ -189,7 +189,7 @@
           "mode": "daily",
           "rating": 889,
           "provisional": false,
-          "games": 82211
+          "games": 47
         }
       ],
       "record": {
@@ -423,5 +423,5 @@
       "opening": "Four Knights Game: Spanish Variation"
     }
   ],
-  "updated": "2026-11-22T16:54:50Z"
+  "updated": "2026-11-22T16:59:54Z"
 }
