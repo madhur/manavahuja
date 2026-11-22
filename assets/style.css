@@ -60,3 +60,6 @@ footer{text-align:center;color:var(--muted);padding:28px 20px 40px;border-top:1p
   td::before{content:attr(data-label);color:var(--muted);font-size:.78rem;text-transform:uppercase}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover,.card:hover{transform:none}}
+
+.legend{color:var(--muted);font-size:.8rem;margin:.75rem 0 0}
+.card .rating[title]{cursor:help}

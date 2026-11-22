@@ -29,21 +29,39 @@
     });
   }
 
+  var MAIN = ['rapid', 'blitz', 'bullet', 'classical', 'daily'];
+  var PROV_TIP = 'Provisional rating: based on few games, so it may change quickly.';
+
   function renderRatings(platforms) {
-    var box = $('ratings-body'), n = 0;
+    var box = $('ratings-body'), items = [], anyProv = false;
     box.replaceChildren();
     Object.keys(PLAT).forEach(function (k) {
       var p = platforms[k];
       if (!p || !p.ratings) return;
-      p.ratings.forEach(function (r) {
-        var c = el('div', 'card');
-        c.appendChild(el('div', 'label', r.mode.replace(/([A-Z])/g, ' $1') + ' · ' + PLAT[k]));
-        c.appendChild(el('div', 'rating', r.rating + (r.provisional ? '?' : '')));
-        c.appendChild(el('div', 'sub', r.games + (r.games === 1 ? ' game' : ' games') + (r.provisional ? ' · provisional' : '')));
-        box.appendChild(c); n++;
-      });
+      p.ratings.forEach(function (r) { items.push({ k: k, r: r }); });
     });
-    if (!n) empty(box, 'Ratings are unavailable right now.');
+    // Main time controls first, rare variants last (stable within each group).
+    items = items.map(function (it, i) { it.i = i; return it; }).sort(function (x, y) {
+      var gx = MAIN.indexOf(x.r.mode) === -1 ? 1 : 0, gy = MAIN.indexOf(y.r.mode) === -1 ? 1 : 0;
+      return gx - gy || x.i - y.i;
+    });
+    items.forEach(function (it) {
+      var r = it.r, c = el('div', 'card');
+      c.appendChild(el('div', 'label', r.mode.replace(/([A-Z])/g, ' $1') + ' · ' + PLAT[it.k]));
+      var num = el('div', 'rating', r.rating + (r.provisional ? '?' : ''));
+      if (r.provisional) { num.title = PROV_TIP; anyProv = true; }
+      c.appendChild(num);
+      c.appendChild(el('div', 'sub', r.games + (r.games === 1 ? ' game' : ' games') + (r.provisional ? ' · provisional' : '')));
+      box.appendChild(c);
+    });
+    if (!items.length) return empty(box, 'Ratings are unavailable right now.');
+    var old = $('ratings-legend');
+    if (old) old.remove();
+    if (anyProv) {
+      var lg = el('p', 'legend', '? = provisional rating, based on only a few games. It will settle as more games are played.');
+      lg.id = 'ratings-legend';
+      box.insertAdjacentElement('afterend', lg);
+    }
   }
 
   function renderRecord(platforms) {
