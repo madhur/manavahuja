@@ -1,28 +1,43 @@
-<html>
-    <head>
-
-        <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Manav Ahuja</title>
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-    </head>
-    <body class="container" style="background-color: #222;">
-        <h1 style="color: lightgray;">Manav is smart</h1>
-        <h2 style="color: lightgray;">Manav will be the superhero</h2>
-        <h3  style="color: lightgray;">Manav is the king of the Purva Sunshine house</h3>
-        <h3  style="color: lightgray;">Manav is the boss of all city</h3>
-
-        <p />
-        <p />
-        <img src="manavahuja.jpg" height="50%" style="margin-top: 50px;" />
-
-       
-         <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
-    </body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manav Ahuja — Chess</title>
+  <meta name="description" content="Manav Ahuja's chess journey: live ratings, results and recent games from Lichess and Chess.com.">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header id="hero">
+    <div class="hero-inner">
+      <img class="avatar" src="manavahuja.jpg" alt="Portrait of Manav Ahuja" width="160" height="160">
+      <div class="hero-text">
+        <p class="kicker">&#9822; Chess Player</p>
+        <h1>Manav Ahuja</h1>
+        <p class="tagline">Age 11 · One World International School · Bengaluru</p>
+        <div class="profile-links" id="profile-links"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="ratings" aria-labelledby="h-ratings">
+      <h2 id="h-ratings">Ratings</h2>
+      <div class="cards" id="ratings-body"></div>
+    </section>
+    <section id="record" aria-labelledby="h-record">
+      <h2 id="h-record">Overall record</h2>
+      <div id="record-body"></div>
+    </section>
+    <section id="matches" aria-labelledby="h-matches">
+      <h2 id="h-matches">Recent matches</h2>
+      <div id="matches-body"></div>
+    </section>
+    <section id="trophies" aria-labelledby="h-trophies">
+      <h2 id="h-trophies">Trophies</h2>
+      <div class="trophy-grid" id="trophies-body"></div>
+    </section>
+  </main>
+  <footer><p id="updated"></p></footer>
+</body>
 </html>
