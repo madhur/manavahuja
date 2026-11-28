@@ -122,7 +122,7 @@
           "platform": "lichess",
           "url": "https://lichess.org/hLhVjGaB",
           "date": "2026-11-21T14:05:00Z",
-          "opponent": "royalrook_26",
+          "opponent": "ROYALROOK_26",
           "opponent_rating": 938,
           "color": "white",
           "result": "L",
@@ -133,7 +133,7 @@
           "platform": "lichess",
           "url": "https://lichess.org/4HYNh7eU",
           "date": "2026-11-15T14:58:12Z",
-          "opponent": "royalrook_26",
+          "opponent": "ROYALROOK_26",
           "opponent_rating": 900,
           "color": "white",
           "result": "W",
@@ -181,9 +181,9 @@
         },
         {
           "mode": "bullet",
-          "rating": 915,
+          "rating": 919,
           "provisional": false,
-          "games": 220
+          "games": 221
         },
         {
           "mode": "daily",
@@ -193,11 +193,22 @@
         }
       ],
       "record": {
-        "win": 211,
+        "win": 212,
         "loss": 180,
         "draw": 13
       },
       "recent": [
+        {
+          "platform": "chesscom",
+          "url": "https://www.chess.com/game/live/187835496490",
+          "date": "2026-11-23T13:10:51Z",
+          "opponent": "Neehit_alt",
+          "opponent_rating": 1123,
+          "color": "white",
+          "result": "W",
+          "time_class": "bullet",
+          "opening": "Sicilian Defense 2.Nf3 d6 3.Nc3 Nc6"
+        },
         {
           "platform": "chesscom",
           "url": "https://www.chess.com/game/live/187486395820",
@@ -296,22 +307,22 @@
           "result": "W",
           "time_class": "rapid",
           "opening": "Scandinavian Defense"
-        },
-        {
-          "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/188473099165",
-          "date": "2026-11-08T17:37:12Z",
-          "opponent": "ChessVegaAcademy",
-          "opponent_rating": 1555,
-          "color": "black",
-          "result": "W",
-          "time_class": "blitz",
-          "opening": null
         }
       ]
     }
   },
   "recent": [
+    {
+      "platform": "chesscom",
+      "url": "https://www.chess.com/game/live/187835496490",
+      "date": "2026-11-23T13:10:51Z",
+      "opponent": "Neehit_alt",
+      "opponent_rating": 1123,
+      "color": "white",
+      "result": "W",
+      "time_class": "bullet",
+      "opening": "Sicilian Defense 2.Nf3 d6 3.Nc3 Nc6"
+    },
     {
       "platform": "lichess",
       "url": "https://lichess.org/mwpdBfCo",
@@ -382,7 +393,7 @@
       "platform": "lichess",
       "url": "https://lichess.org/hLhVjGaB",
       "date": "2026-11-21T14:05:00Z",
-      "opponent": "royalrook_26",
+      "opponent": "ROYALROOK_26",
       "opponent_rating": 938,
       "color": "white",
       "result": "L",
@@ -404,24 +415,13 @@
       "platform": "lichess",
       "url": "https://lichess.org/4HYNh7eU",
       "date": "2026-11-15T14:58:12Z",
-      "opponent": "royalrook_26",
+      "opponent": "ROYALROOK_26",
       "opponent_rating": 900,
       "color": "white",
       "result": "W",
       "time_class": "rapid",
       "opening": "Petrov's Defense: Three Knights Game"
-    },
-    {
-      "platform": "lichess",
-      "url": "https://lichess.org/QKnZS222",
-      "date": "2026-11-15T14:33:36Z",
-      "opponent": "tharunrajeev",
-      "opponent_rating": 1065,
-      "color": "white",
-      "result": "W",
-      "time_class": "rapid",
-      "opening": "Four Knights Game: Spanish Variation"
     }
   ],
-  "updated": "2026-11-22T16:59:54Z"
+  "updated": "2026-11-28T03:03:13Z"
 }
