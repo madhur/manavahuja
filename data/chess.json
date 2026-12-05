@@ -5,15 +5,15 @@
       "ratings": [
         {
           "mode": "rapid",
-          "rating": 1161,
-          "games": 20,
+          "rating": 1121,
+          "games": 23,
           "provisional": false
         },
         {
           "mode": "bullet",
-          "rating": 1356,
-          "games": 15,
-          "provisional": true
+          "rating": 1358,
+          "games": 21,
+          "provisional": false
         },
         {
           "mode": "classical",
@@ -47,11 +47,110 @@
         }
       ],
       "record": {
-        "win": 31,
-        "loss": 33,
-        "draw": 1
+        "win": 35,
+        "loss": 37,
+        "draw": 2
       },
       "recent": [
+        {
+          "platform": "lichess",
+          "url": "https://lichess.org/q1jfjePX",
+          "date": "2026-12-02T15:15:32Z",
+          "opponent": "javi86D",
+          "opponent_rating": 1299,
+          "color": "black",
+          "result": "W",
+          "time_class": "bullet",
+          "opening": "Italian Game: Two Knights Defense, Modern Bishop's Opening"
+        },
+        {
+          "platform": "lichess",
+          "url": "https://lichess.org/uOAusFNQ",
+          "date": "2026-12-01T14:42:40Z",
+          "opponent": "JackOfAllHobbies",
+          "opponent_rating": 1368,
+          "color": "black",
+          "result": "L",
+          "time_class": "bullet",
+          "opening": "Four Knights Game: Spanish Variation"
+        },
+        {
+          "platform": "lichess",
+          "url": "https://lichess.org/R8xSnRsS",
+          "date": "2026-11-29T08:03:25Z",
+          "opponent": "amowin",
+          "opponent_rating": 1451,
+          "color": "black",
+          "result": "L",
+          "time_class": "bullet",
+          "opening": "King's Pawn Game: Wayward Queen Attack"
+        },
+        {
+          "platform": "lichess",
+          "url": "https://lichess.org/CPcSQKrI",
+          "date": "2026-11-29T08:01:30Z",
+          "opponent": "marylin_m",
+          "opponent_rating": 1280,
+          "color": "white",
+          "result": "W",
+          "time_class": "bullet",
+          "opening": "Zukertort Opening: Tennison Gambit"
+        },
+        {
+          "platform": "lichess",
+          "url": "https://lichess.org/kS7UNYtw",
+          "date": "2026-11-29T08:00:28Z",
+          "opponent": "David3006miu",
+          "opponent_rating": 1372,
+          "color": "black",
+          "result": "L",
+          "time_class": "bullet",
+          "opening": "King's Pawn Game: Napoleon Attack"
+        },
+        {
+          "platform": "lichess",
+          "url": "https://lichess.org/38pAzRjL",
+          "date": "2026-11-29T07:59:18Z",
+          "opponent": "Pmedhansh12",
+          "opponent_rating": 1363,
+          "color": "white",
+          "result": "W",
+          "time_class": "bullet",
+          "opening": "Zukertort Opening: Tennison Gambit"
+        },
+        {
+          "platform": "lichess",
+          "url": "https://lichess.org/SH6OKpbM",
+          "date": "2026-11-28T14:40:32Z",
+          "opponent": "sarvesh_2026",
+          "opponent_rating": 928,
+          "color": "black",
+          "result": "D",
+          "time_class": "rapid",
+          "opening": "King's Knight Opening: Normal Variation"
+        },
+        {
+          "platform": "lichess",
+          "url": "https://lichess.org/aKqCYZTu",
+          "date": "2026-11-28T14:28:30Z",
+          "opponent": "fire_blazer21",
+          "opponent_rating": 822,
+          "color": "white",
+          "result": "W",
+          "time_class": "rapid",
+          "opening": "Vienna Game: Anderssen Defense"
+        },
+        {
+          "platform": "lichess",
+          "url": "https://lichess.org/QWAJipf3",
+          "date": "2026-11-28T14:12:52Z",
+          "opponent": "ROYALROOK_26",
+          "opponent_rating": 1024,
+          "color": "white",
+          "result": "L",
+          "time_class": "rapid",
+          "opening": "Petrov's Defense: Three Knights Game"
+        },
         {
           "platform": "lichess",
           "url": "https://lichess.org/mwpdBfCo",
@@ -62,105 +161,6 @@
           "result": "W",
           "time_class": "rapid",
           "opening": "Four Knights Game: Italian Variation"
-        },
-        {
-          "platform": "lichess",
-          "url": "https://lichess.org/wE6aOmX5",
-          "date": "2026-11-22T14:52:30Z",
-          "opponent": "Magizhmithran12",
-          "opponent_rating": 843,
-          "color": "black",
-          "result": "W",
-          "time_class": "rapid",
-          "opening": "Four Knights Game: Italian Variation"
-        },
-        {
-          "platform": "lichess",
-          "url": "https://lichess.org/S8KaDpLm",
-          "date": "2026-11-22T14:22:07Z",
-          "opponent": "somulatha",
-          "opponent_rating": 1378,
-          "color": "white",
-          "result": "W",
-          "time_class": "rapid",
-          "opening": "Four Knights Game: Italian Variation"
-        },
-        {
-          "platform": "lichess",
-          "url": "https://lichess.org/x0w2AypN",
-          "date": "2026-11-21T15:21:15Z",
-          "opponent": "prathibhasushmitha",
-          "opponent_rating": 812,
-          "color": "black",
-          "result": "W",
-          "time_class": "rapid",
-          "opening": null
-        },
-        {
-          "platform": "lichess",
-          "url": "https://lichess.org/C2wVxyqE",
-          "date": "2026-11-21T14:51:00Z",
-          "opponent": "Lakshitjha",
-          "opponent_rating": 947,
-          "color": "white",
-          "result": "L",
-          "time_class": "rapid",
-          "opening": "Italian Game: Blackburne-Kosti\u0107 Gambit"
-        },
-        {
-          "platform": "lichess",
-          "url": "https://lichess.org/3zs90dhZ",
-          "date": "2026-11-21T14:23:58Z",
-          "opponent": "pavanchess1234",
-          "opponent_rating": 716,
-          "color": "black",
-          "result": "W",
-          "time_class": "rapid",
-          "opening": "Italian Game: Anti-Fried Liver Defense"
-        },
-        {
-          "platform": "lichess",
-          "url": "https://lichess.org/hLhVjGaB",
-          "date": "2026-11-21T14:05:00Z",
-          "opponent": "ROYALROOK_26",
-          "opponent_rating": 938,
-          "color": "white",
-          "result": "L",
-          "time_class": "rapid",
-          "opening": "Petrov's Defense: Three Knights Game"
-        },
-        {
-          "platform": "lichess",
-          "url": "https://lichess.org/4HYNh7eU",
-          "date": "2026-11-15T14:58:12Z",
-          "opponent": "ROYALROOK_26",
-          "opponent_rating": 900,
-          "color": "white",
-          "result": "W",
-          "time_class": "rapid",
-          "opening": "Petrov's Defense: Three Knights Game"
-        },
-        {
-          "platform": "lichess",
-          "url": "https://lichess.org/QKnZS222",
-          "date": "2026-11-15T14:33:36Z",
-          "opponent": "tharunrajeev",
-          "opponent_rating": 1065,
-          "color": "white",
-          "result": "W",
-          "time_class": "rapid",
-          "opening": "Four Knights Game: Spanish Variation"
-        },
-        {
-          "platform": "lichess",
-          "url": "https://lichess.org/h283tYAT",
-          "date": "2026-11-15T14:20:25Z",
-          "opponent": "Avyansh22",
-          "opponent_rating": 624,
-          "color": "black",
-          "result": "W",
-          "time_class": "rapid",
-          "opening": "Queen's Pawn Game: Symmetrical Variation"
         }
       ]
     },
@@ -171,19 +171,19 @@
           "mode": "rapid",
           "rating": 1117,
           "provisional": false,
-          "games": 74
+          "games": 76
         },
         {
           "mode": "blitz",
-          "rating": 753,
+          "rating": 728,
           "provisional": false,
-          "games": 63
+          "games": 68
         },
         {
           "mode": "bullet",
-          "rating": 919,
+          "rating": 921,
           "provisional": false,
-          "games": 221
+          "games": 223
         },
         {
           "mode": "daily",
@@ -193,120 +193,120 @@
         }
       ],
       "record": {
-        "win": 212,
-        "loss": 180,
+        "win": 220,
+        "loss": 181,
         "draw": 13
       },
       "recent": [
         {
           "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/187835496490",
-          "date": "2026-11-23T13:10:51Z",
-          "opponent": "Neehit_alt",
-          "opponent_rating": 1123,
-          "color": "white",
-          "result": "W",
-          "time_class": "bullet",
-          "opening": "Sicilian Defense 2.Nf3 d6 3.Nc3 Nc6"
-        },
-        {
-          "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/187486395820",
-          "date": "2026-11-18T16:03:03Z",
-          "opponent": "Keshikaaaaaaaa",
-          "opponent_rating": 838,
+          "url": "https://www.chess.com/game/live/188616919414",
+          "date": "2026-12-03T13:06:20Z",
+          "opponent": "Jeremy-77",
+          "opponent_rating": 933,
           "color": "white",
           "result": "L",
-          "time_class": "rapid",
-          "opening": "Three Knights Opening 3...d6"
+          "time_class": "bullet",
+          "opening": "Scandinavian Defense"
         },
         {
           "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/187248795908",
-          "date": "2026-11-15T08:58:26Z",
-          "opponent": "I_Show_Speed_And_Accuracy",
-          "opponent_rating": 2010,
+          "url": "https://www.chess.com/game/live/188612894474",
+          "date": "2026-12-03T12:13:31Z",
+          "opponent": "Apk1054",
+          "opponent_rating": 353,
+          "color": "black",
+          "result": "W",
+          "time_class": "blitz",
+          "opening": "Indian Game Knights Variation"
+        },
+        {
+          "platform": "chesscom",
+          "url": "https://www.chess.com/game/live/188612509658",
+          "date": "2026-12-03T12:05:30Z",
+          "opponent": "Apk1054",
+          "opponent_rating": 364,
+          "color": "white",
+          "result": "W",
+          "time_class": "blitz",
+          "opening": "Scandinavian Defense 2.exd5"
+        },
+        {
+          "platform": "chesscom",
+          "url": "https://www.chess.com/game/live/188612171358",
+          "date": "2026-12-03T11:59:10Z",
+          "opponent": "Apk1054",
+          "opponent_rating": 376,
           "color": "black",
           "result": "L",
-          "time_class": "bullet",
-          "opening": "Italian Game"
+          "time_class": "blitz",
+          "opening": "Nimzowitsch Defense Kennedy Riemann Defense"
         },
         {
           "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/187248222584",
-          "date": "2026-11-15T08:46:25Z",
-          "opponent": "gokuy879",
-          "opponent_rating": 114,
-          "color": "black",
-          "result": "W",
-          "time_class": "rapid",
-          "opening": "Four Knights Game Italian Variation"
-        },
-        {
-          "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/187247718668",
-          "date": "2026-11-15T08:44:08Z",
-          "opponent": "gokuy879",
-          "opponent_rating": 114,
-          "color": "white",
-          "result": "D",
-          "time_class": "rapid",
-          "opening": "Four Knights Game Spanish Variation"
-        },
-        {
-          "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/187174721560",
-          "date": "2026-11-14T06:49:06Z",
-          "opponent": "gokuy879",
-          "opponent_rating": 100,
-          "color": "black",
-          "result": "W",
-          "time_class": "bullet",
-          "opening": "Kings Pawn Opening 1...e5"
-        },
-        {
-          "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/186979674794",
-          "date": "2026-11-11T12:34:19Z",
-          "opponent": "gokuy879",
-          "opponent_rating": 102,
-          "color": "black",
-          "result": "W",
-          "time_class": "bullet",
-          "opening": "Bishops Opening 2...Nc6"
-        },
-        {
-          "platform": "chesscom",
-          "url": "https://www.chess.com/game/daily/1059765996",
-          "date": "2026-11-09T17:13:53Z",
-          "opponent": "gokuy879",
-          "opponent_rating": 400,
+          "url": "https://www.chess.com/game/live/188612020332",
+          "date": "2026-12-03T11:54:31Z",
+          "opponent": "Apk1054",
+          "opponent_rating": 286,
           "color": "white",
           "result": "W",
-          "time_class": "daily",
+          "time_class": "blitz",
+          "opening": "Alekhines Defense 2.Nc3"
+        },
+        {
+          "platform": "chesscom",
+          "url": "https://www.chess.com/game/live/188230763632",
+          "date": "2026-11-28T16:40:22Z",
+          "opponent": "Apk1054",
+          "opponent_rating": 191,
+          "color": "white",
+          "result": "W",
+          "time_class": "bullet",
+          "opening": "Kings Pawn Opening"
+        },
+        {
+          "platform": "chesscom",
+          "url": "https://www.chess.com/game/live/188228873782",
+          "date": "2026-11-28T16:13:06Z",
+          "opponent": "chessfalcon12378",
+          "opponent_rating": 113,
+          "color": "white",
+          "result": "W",
+          "time_class": "rapid",
+          "opening": "Giuoco Piano Game Four Knights Game 5.O O"
+        },
+        {
+          "platform": "chesscom",
+          "url": "https://www.chess.com/game/live/188228407708",
+          "date": "2026-11-28T16:09:19Z",
+          "opponent": "Apk1054",
+          "opponent_rating": 177,
+          "color": "white",
+          "result": "W",
+          "time_class": "blitz",
           "opening": "Kings Pawn Opening Kings Knight Variation"
         },
         {
           "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/186851904088",
-          "date": "2026-11-09T15:16:48Z",
-          "opponent": "gokuy879",
-          "opponent_rating": 100,
-          "color": "black",
+          "url": "https://www.chess.com/game/live/188228287448",
+          "date": "2026-11-28T16:03:17Z",
+          "opponent": "Apk1054",
+          "opponent_rating": 202,
+          "color": "white",
           "result": "W",
-          "time_class": "rapid",
-          "opening": "Four Knights Game Italian Variation"
+          "time_class": "bullet",
+          "opening": "Kings Pawn Opening Latvian Mlotkowski Variation"
         },
         {
           "platform": "chesscom",
-          "url": "https://www.chess.com/game/live/186840240562",
-          "date": "2026-11-09T11:47:18Z",
-          "opponent": "anjalichopra2",
-          "opponent_rating": 257,
+          "url": "https://www.chess.com/game/live/188227890680",
+          "date": "2026-11-28T16:01:05Z",
+          "opponent": "Apk1054",
+          "opponent_rating": 204,
           "color": "white",
           "result": "W",
           "time_class": "rapid",
-          "opening": "Scandinavian Defense"
+          "opening": "Four Knights Game Spanish Variation Ranken Variation"
         }
       ]
     }
@@ -314,114 +314,114 @@
   "recent": [
     {
       "platform": "chesscom",
-      "url": "https://www.chess.com/game/live/187835496490",
-      "date": "2026-11-23T13:10:51Z",
-      "opponent": "Neehit_alt",
-      "opponent_rating": 1123,
+      "url": "https://www.chess.com/game/live/188616919414",
+      "date": "2026-12-03T13:06:20Z",
+      "opponent": "Jeremy-77",
+      "opponent_rating": 933,
       "color": "white",
-      "result": "W",
+      "result": "L",
       "time_class": "bullet",
-      "opening": "Sicilian Defense 2.Nf3 d6 3.Nc3 Nc6"
-    },
-    {
-      "platform": "lichess",
-      "url": "https://lichess.org/mwpdBfCo",
-      "date": "2026-11-22T15:10:39Z",
-      "opponent": "arjunvj7",
-      "opponent_rating": 1107,
-      "color": "black",
-      "result": "W",
-      "time_class": "rapid",
-      "opening": "Four Knights Game: Italian Variation"
-    },
-    {
-      "platform": "lichess",
-      "url": "https://lichess.org/wE6aOmX5",
-      "date": "2026-11-22T14:52:30Z",
-      "opponent": "Magizhmithran12",
-      "opponent_rating": 843,
-      "color": "black",
-      "result": "W",
-      "time_class": "rapid",
-      "opening": "Four Knights Game: Italian Variation"
-    },
-    {
-      "platform": "lichess",
-      "url": "https://lichess.org/S8KaDpLm",
-      "date": "2026-11-22T14:22:07Z",
-      "opponent": "somulatha",
-      "opponent_rating": 1378,
-      "color": "white",
-      "result": "W",
-      "time_class": "rapid",
-      "opening": "Four Knights Game: Italian Variation"
-    },
-    {
-      "platform": "lichess",
-      "url": "https://lichess.org/x0w2AypN",
-      "date": "2026-11-21T15:21:15Z",
-      "opponent": "prathibhasushmitha",
-      "opponent_rating": 812,
-      "color": "black",
-      "result": "W",
-      "time_class": "rapid",
-      "opening": null
-    },
-    {
-      "platform": "lichess",
-      "url": "https://lichess.org/C2wVxyqE",
-      "date": "2026-11-21T14:51:00Z",
-      "opponent": "Lakshitjha",
-      "opponent_rating": 947,
-      "color": "white",
-      "result": "L",
-      "time_class": "rapid",
-      "opening": "Italian Game: Blackburne-Kosti\u0107 Gambit"
-    },
-    {
-      "platform": "lichess",
-      "url": "https://lichess.org/3zs90dhZ",
-      "date": "2026-11-21T14:23:58Z",
-      "opponent": "pavanchess1234",
-      "opponent_rating": 716,
-      "color": "black",
-      "result": "W",
-      "time_class": "rapid",
-      "opening": "Italian Game: Anti-Fried Liver Defense"
-    },
-    {
-      "platform": "lichess",
-      "url": "https://lichess.org/hLhVjGaB",
-      "date": "2026-11-21T14:05:00Z",
-      "opponent": "ROYALROOK_26",
-      "opponent_rating": 938,
-      "color": "white",
-      "result": "L",
-      "time_class": "rapid",
-      "opening": "Petrov's Defense: Three Knights Game"
+      "opening": "Scandinavian Defense"
     },
     {
       "platform": "chesscom",
-      "url": "https://www.chess.com/game/live/187486395820",
-      "date": "2026-11-18T16:03:03Z",
-      "opponent": "Keshikaaaaaaaa",
-      "opponent_rating": 838,
+      "url": "https://www.chess.com/game/live/188612894474",
+      "date": "2026-12-03T12:13:31Z",
+      "opponent": "Apk1054",
+      "opponent_rating": 353,
+      "color": "black",
+      "result": "W",
+      "time_class": "blitz",
+      "opening": "Indian Game Knights Variation"
+    },
+    {
+      "platform": "chesscom",
+      "url": "https://www.chess.com/game/live/188612509658",
+      "date": "2026-12-03T12:05:30Z",
+      "opponent": "Apk1054",
+      "opponent_rating": 364,
       "color": "white",
+      "result": "W",
+      "time_class": "blitz",
+      "opening": "Scandinavian Defense 2.exd5"
+    },
+    {
+      "platform": "chesscom",
+      "url": "https://www.chess.com/game/live/188612171358",
+      "date": "2026-12-03T11:59:10Z",
+      "opponent": "Apk1054",
+      "opponent_rating": 376,
+      "color": "black",
       "result": "L",
-      "time_class": "rapid",
-      "opening": "Three Knights Opening 3...d6"
+      "time_class": "blitz",
+      "opening": "Nimzowitsch Defense Kennedy Riemann Defense"
+    },
+    {
+      "platform": "chesscom",
+      "url": "https://www.chess.com/game/live/188612020332",
+      "date": "2026-12-03T11:54:31Z",
+      "opponent": "Apk1054",
+      "opponent_rating": 286,
+      "color": "white",
+      "result": "W",
+      "time_class": "blitz",
+      "opening": "Alekhines Defense 2.Nc3"
     },
     {
       "platform": "lichess",
-      "url": "https://lichess.org/4HYNh7eU",
-      "date": "2026-11-15T14:58:12Z",
-      "opponent": "ROYALROOK_26",
-      "opponent_rating": 900,
+      "url": "https://lichess.org/q1jfjePX",
+      "date": "2026-12-02T15:15:32Z",
+      "opponent": "javi86D",
+      "opponent_rating": 1299,
+      "color": "black",
+      "result": "W",
+      "time_class": "bullet",
+      "opening": "Italian Game: Two Knights Defense, Modern Bishop's Opening"
+    },
+    {
+      "platform": "lichess",
+      "url": "https://lichess.org/uOAusFNQ",
+      "date": "2026-12-01T14:42:40Z",
+      "opponent": "JackOfAllHobbies",
+      "opponent_rating": 1368,
+      "color": "black",
+      "result": "L",
+      "time_class": "bullet",
+      "opening": "Four Knights Game: Spanish Variation"
+    },
+    {
+      "platform": "lichess",
+      "url": "https://lichess.org/R8xSnRsS",
+      "date": "2026-11-29T08:03:25Z",
+      "opponent": "amowin",
+      "opponent_rating": 1451,
+      "color": "black",
+      "result": "L",
+      "time_class": "bullet",
+      "opening": "King's Pawn Game: Wayward Queen Attack"
+    },
+    {
+      "platform": "lichess",
+      "url": "https://lichess.org/CPcSQKrI",
+      "date": "2026-11-29T08:01:30Z",
+      "opponent": "marylin_m",
+      "opponent_rating": 1280,
       "color": "white",
       "result": "W",
-      "time_class": "rapid",
-      "opening": "Petrov's Defense: Three Knights Game"
+      "time_class": "bullet",
+      "opening": "Zukertort Opening: Tennison Gambit"
+    },
+    {
+      "platform": "lichess",
+      "url": "https://lichess.org/kS7UNYtw",
+      "date": "2026-11-29T08:00:28Z",
+      "opponent": "David3006miu",
+      "opponent_rating": 1372,
+      "color": "black",
+      "result": "L",
+      "time_class": "bullet",
+      "opening": "King's Pawn Game: Napoleon Attack"
     }
   ],
-  "updated": "2026-11-28T03:03:13Z"
+  "updated": "2026-12-05T02:31:33Z"
 }
